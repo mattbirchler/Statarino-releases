@@ -4,9 +4,9 @@
 
 A system monitor for the Mac menu bar. One menu bar item shows the numbers you choose, and a click opens the detail.
 
-**[Download Statarino](https://github.com/mattbirchler/Statarino-releases/releases/latest/download/Statarino.zip)**
+**[Download Statarino](https://github.com/mattbirchler/Statarino-releases/releases/latest/download/Statarino.dmg)**
 
-Unzip it and drag Statarino to your Applications folder. It needs macOS 26 or later, and runs on Apple silicon and Intel Macs.
+Open the disk image and drag Statarino to your Applications folder. It needs macOS 26 or later, and runs on Apple silicon and Intel Macs.
 
 <img src="docs/menubar.png" width="271" alt="The Statarino menu bar item showing a CPU graph, CPU percent and network speeds">
 
