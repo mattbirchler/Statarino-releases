@@ -6,6 +6,20 @@
         <description>Updates for Statarino</description>
         <language>en</language>
         <item>
+            <title>Statarino 0.9.2</title>
+            <pubDate>Fri, 27 Nov 2026 22:32:44 GMT</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Statarino can now record what your Mac is doing to a spreadsheet file.</p>
+<h3>Recordings</h3>
+<ul><li>Press the small record button in any dropdown section to start saving that metric every second. Press Stop when you are done, and the file opens in Finder.</li><li>To record several metrics into one file, such as CPU and Battery during a stress test while charging, press Record at the bottom of the dropdown and pick them.</li><li>Files are plain CSV in your Downloads folder, so Numbers, Excel or a script can chart them. Each row has the time, the seconds since you started, and the raw values.</li><li>A red dot appears in the menu bar while a recording runs, so you never forget one.</li><li>Your Mac stays awake while recording, so a long test is not cut short.</li></ul>
+<p>The first time you record, macOS asks whether Statarino may save to Downloads.</p>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9.2-4/Statarino-0.9.2-4.zip" type="application/octet-stream" sparkle:edSignature="zOHOXuesvWCwcUj38pqcpmGTWz2QWzFos1++bSxhkMmxPA3Tu67BPUtejz0S8tq65VexFx/dJmamfTn4SDX0CQ==" length="4329532"/>
+        </item>
+        <item>
             <title>Statarino 0.9.1</title>
             <pubDate>Fri, 27 Nov 2026 13:18:31 GMT</pubDate>
             <sparkle:version>3</sparkle:version>
