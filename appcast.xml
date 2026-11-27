@@ -5,5 +5,23 @@
         <link>https://raw.githubusercontent.com/mattbirchler/Statarino-releases/main/appcast.xml</link>
         <description>Updates for Statarino</description>
         <language>en</language>
+        <item>
+            <title>Statarino 0.9</title>
+            <pubDate>Fri, 27 Nov 2026 04:56:59 GMT</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>The first public release of Statarino, a system monitor that lives in your menu bar. It is numbered 0.9 because a few things have only been tested on one Mac so far. If something looks wrong on yours, please say so.</p>
+<h3>In the menu bar</h3>
+<ul><li>One item shows the numbers you choose: CPU, network, memory, disk, GPU and battery.</li><li>22 widgets to pick from, as numbers, bars or history graphs. Each one keeps a fixed width, so the menu bar never shifts as values change.</li></ul>
+<h3>In the dropdown</h3>
+<ul><li>Click the item for the detail: history graphs, usage for each core, top processes by CPU and by memory, traffic for each app, and space on every drive.</li><li>Fold any section down to its headline numbers with the chevron in its corner.</li></ul>
+<h3>Yours to set up</h3>
+<ul><li>Five color schemes, in dark or light.</li><li>Reorder, add and remove widgets in Settings, with a live preview.</li></ul>
+<p>Statarino is built to stay out of the way: it uses well under one percent of a single processor core.</p>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9-2/Statarino-0.9-2.zip" type="application/octet-stream" sparkle:edSignature="oFQPVjSROIClNEvDB/HwiTUeODffTTdoVCvrXoZAE0GDhzEcjmiIUzSFlaCf/41PC7GisRUKTh48hDaYNFsJAQ==" length="4181733"/>
+        </item>
     </channel>
 </rss>
