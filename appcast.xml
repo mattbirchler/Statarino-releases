@@ -6,6 +6,20 @@
         <description>Updates for Statarino</description>
         <language>en</language>
         <item>
+            <title>Statarino 0.9.1</title>
+            <pubDate>Fri, 27 Nov 2026 13:18:31 GMT</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Statarino now shows what your charger is doing.</p>
+<h3>Charger power</h3>
+<ul><li>When you are plugged in, the battery section shows how many watts the charger is delivering right now.</li><li>Open the section to see what you are plugged into, how much power your Mac is using, and how much is going into the battery.</li><li>A charger rarely delivers its full rating, so this is a quick way to see whether a cable or charger is slower than it should be.</li></ul>
+<p>macOS takes up to a minute to report these figures after you plug in, and refreshes them a few times a minute after that.</p>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9.1-3/Statarino-0.9.1-3.zip" type="application/octet-stream" sparkle:edSignature="A/qqoNuK/dQcj8sFK35/BkAQcD/yS8Edr9bx1B4YRkWufFPboTt+mBB8oRLJSw5NYTiFxa9BPRhTawJQniabCg==" length="4197120"/>
+        </item>
+        <item>
             <title>Statarino 0.9</title>
             <pubDate>Fri, 27 Nov 2026 04:56:59 GMT</pubDate>
             <sparkle:version>2</sparkle:version>
