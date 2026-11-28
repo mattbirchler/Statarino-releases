@@ -6,6 +6,21 @@
         <description>Updates for Statarino</description>
         <language>en</language>
         <item>
+            <title>Statarino 0.9.4</title>
+            <pubDate>Sat, 28 Nov 2026 16:25:51 GMT</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Recordings now tell you what was happening on your Mac, so a jump in a chart comes with a likely reason.</p>
+<h3>Events in recordings</h3>
+<ul><li>While it records, Statarino notes things that can change the numbers: an app opening or quitting, the charger being plugged in or unplugged, sleep and wake, the screen locking, Low Power Mode, thermal pressure, a change of network, and displays or drives being connected.</li><li>The report draws each event as a dashed line through every chart with a label above it, so you can see that power rose when the charger went in or that the CPU jumped when an app opened. Events also show in the hover box and in a new Events table.</li><li>The CSV has a new last column, <code>events</code>, with the same words for spreadsheets and scripts. Everything before it is unchanged.</li><li>Good to know before you share a report: it now names the apps you opened while recording.</li></ul>
+<h3>Taller charts</h3>
+<ul><li>The charts in the report are about 40 percent taller, so small differences are easier to see.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9.4-6/Statarino-0.9.4-6.zip" type="application/octet-stream" sparkle:edSignature="1R8s2jprZGhxQ2Hfn/IjtKwApes54feCjm90dV5FWpg86my2NY/ALCcUUa6DUELI/NV0OjS8v7NGs7GHaZvGBA==" length="4372166"/>
+        </item>
+        <item>
             <title>Statarino 0.9.3</title>
             <pubDate>Sat, 28 Nov 2026 00:31:33 GMT</pubDate>
             <sparkle:version>5</sparkle:version>
