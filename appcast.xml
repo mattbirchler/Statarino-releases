@@ -6,6 +6,19 @@
         <description>Updates for Statarino</description>
         <language>en</language>
         <item>
+            <title>Statarino 0.9.3</title>
+            <pubDate>Sat, 28 Nov 2026 00:31:33 GMT</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Every recording now comes with a report you can look at and share.</p>
+<h3>Recording reports</h3>
+<ul><li>When you stop a recording, Statarino saves an HTML report next to the CSV in Downloads and opens it in your browser.</li><li>The report sums up the recording: how long it ran, charge used, average battery power, energy used, how long a full battery would last at that pace, and averages and peaks for everything else you recorded.</li><li>Each metric gets a chart on the same timeline. Hover to read every value at one moment, or drag across a chart to zoom in.</li><li>It is a single file that works offline, so you can send it to someone or take a screenshot of it. The CSV is still there for spreadsheets and scripts.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9.3-5/Statarino-0.9.3-5.zip" type="application/octet-stream" sparkle:edSignature="Qpd6vNH3mJkyet85mkvtT2YzVJPmIQrWitLRHULX6JH3aD4hrQs9y43VYK1b16Zu9lzrYKiJZPSxGuM9C11BDQ==" length="4350364"/>
+        </item>
+        <item>
             <title>Statarino 0.9.2</title>
             <pubDate>Fri, 27 Nov 2026 22:32:44 GMT</pubDate>
             <sparkle:version>4</sparkle:version>
