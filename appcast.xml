@@ -6,6 +6,19 @@
         <description>Updates for Statarino</description>
         <language>en</language>
         <item>
+            <title>Statarino 0.9.6</title>
+            <pubDate>Sun, 29 Nov 2026 01:30:12 GMT</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Recording time limits are no longer only the preset ones: you can type your own.</p>
+<h3>Custom time limit</h3>
+<ul><li>The time limit row in the Record options has a new last button (three dots). Click it and type how long to record for.</li><li>A plain number is minutes, so <code>90</code> records for an hour and a half. You can also type <code>1:30</code>, <code>2h</code>, <code>45m</code> or <code>1h 30m</code>.</li><li>The line underneath shows what Statarino understood, such as &quot;Stops after 1 hour 30 minutes&quot;, before you start. Press Return or click Record to begin.</li><li>A custom limit can be anything from under a minute up to a week.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9.6-8/Statarino-0.9.6-8.zip" type="application/octet-stream" sparkle:edSignature="P5LkYShIaQ0oUAzbZwOCKVYBGR39A5tLeHhpJhDbEnKMuTFDR23Y9B/B69yITuxQ0MNVeY8hy4uwPRO7WNUvBg==" length="4409109"/>
+        </item>
+        <item>
             <title>Statarino 0.9.5</title>
             <pubDate>Sun, 29 Nov 2026 00:16:45 GMT</pubDate>
             <sparkle:version>7</sparkle:version>
