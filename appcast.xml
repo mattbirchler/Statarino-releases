@@ -6,6 +6,19 @@
         <description>Updates for Statarino</description>
         <language>en</language>
         <item>
+            <title>Statarino 0.9.5</title>
+            <pubDate>Sun, 29 Nov 2026 00:16:45 GMT</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>A recording can now stop itself, so you can start a test and walk away.</p>
+<h3>Timed recordings</h3>
+<ul><li>When you start a recording, pick how long it should run: 5, 15 or 30 minutes, or 1, 2, 4 or 8 hours. Leave it on Off to record until you press Stop, as before.</li><li>When the time is up, Statarino stops the recording and saves the CSV and the report just as Stop would. The report opens in the background, so it does not interrupt what you are doing.</li><li>While a timed recording runs, the dropdown shows how far along it is, for example &quot;00:42:13 of 1 hour&quot;. You can still press Stop early.</li><li>The record button on each section now opens the same options with that module already picked, so you can set a time limit there too. Starting a recording from a section takes one more click than it did.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9.5-7/Statarino-0.9.5-7.zip" type="application/octet-stream" sparkle:edSignature="tZOwqys71Iky401vuIVyPhSlQY/6vjrh9AxYh9OqthA9gbxCPQkGhM7D5nTbHQ158Zyd7cWk9O23S3/hvR5MAQ==" length="4388434"/>
+        </item>
+        <item>
             <title>Statarino 0.9.4</title>
             <pubDate>Sat, 28 Nov 2026 16:25:51 GMT</pubDate>
             <sparkle:version>6</sparkle:version>
