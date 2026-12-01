@@ -6,6 +6,22 @@
         <description>Updates for Statarino</description>
         <language>en</language>
         <item>
+            <title>Statarino 0.9.8</title>
+            <pubDate>Tue, 01 Dec 2026 00:33:01 GMT</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Recordings no longer make it look like your startup drive was disconnected when macOS is working on an update.</p>
+<h3>Clearer update events</h3>
+<ul><li>While preparing an update, macOS can mount a second copy of its system volume, also called Macintosh HD. Recordings could show this as &quot;Unmounted Macintosh HD&quot; and &quot;Mounted Macintosh HD&quot;, even though nothing had happened to your drive.</li><li>These now show as &quot;macOS update activity&quot;, once for each burst instead of several times in a row.</li><li>Recordings ignore other volumes that macOS uses behind the scenes. External drives, disk images and network drives still show by name.</li></ul>
+<h3>If you compare apps or browsers</h3>
+<ul><li>Update work can use extra power, so if you see &quot;macOS update activity&quot; in a test, run that test again.</li><li>Statarino only notices updates that mount or unmount one of these volumes, so an update can still be running without this event. Before you compare, install any waiting update or turn off automatic updates until you are done.</li></ul>
+<p>Reports you already have keep their old labels. We have not yet been able to test this during a real macOS update.</p>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9.8-10/Statarino-0.9.8-10.zip" type="application/octet-stream" sparkle:edSignature="sqPKfrLU/DG53S/L2si9m7BjrT8n8FdaXV94k7WQ8VKaZBI4Gdu5NFuEzIo7MdVP8VvlVARkRzarWc6Cfn1TDQ==" length="4425742"/>
+        </item>
+        <item>
             <title>Statarino 0.9.7</title>
             <pubDate>Tue, 01 Dec 2026 00:24:28 GMT</pubDate>
             <sparkle:version>9</sparkle:version>
