@@ -6,6 +6,24 @@
         <description>Updates for Statarino</description>
         <language>en</language>
         <item>
+            <title>Statarino 0.9.7</title>
+            <pubDate>Tue, 01 Dec 2026 00:24:28 GMT</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Recordings now measure battery energy much more accurately, so you can compare how much power two apps or browsers use.</p>
+<h3>More accurate battery figures</h3>
+<ul><li>Before, the report used a battery reading that macOS takes about once a minute, so a spike of a few seconds could count as a full minute. Now it uses running totals that macOS adds to about once a second.</li><li>In a 30 minute test on battery, the old method came out 24% higher than the new one.</li><li>Average power, energy, drain and battery life all use the new totals. The battery chart shows average power between macOS updates.</li><li>macOS updates the totals about once a minute, so the report measures from the first update in a recording to the last and shows how long that was. Record for at least a few minutes. For comparisons, 30 minutes or more is better.</li></ul>
+<h3>Know which figures to trust</h3>
+<ul><li>If the totals are missing or have a gap, such as when the Mac sleeps, the report marks its battery power, energy, drain and battery life figures as estimates and says not to use them for comparisons.</li><li>When a recording uses or charges at least 15% of the battery, the report checks the totals against the change in the battery&#x27;s charge. It warns you if they differ by more than 10%.</li><li>&quot;Average from the charger&quot; still uses momentary readings, so it is not a good figure to compare.</li></ul>
+<h3>Comparing two apps</h3>
+<ul><li>Battery power covers the whole Mac, so keep everything else the same. Stay on battery, keep the display on at a fixed brightness, and do the same work in each app.</li><li>Repeat each test a few times, alternate which app goes first, and compare average power. If the gap between apps is no bigger than the difference between runs of the same app, it&#x27;s too close to call.</li></ul>
+<p>The CSV has eight new battery columns just before <code>events</code>. Recordings you already have do not include this data, so their figures cannot be corrected. We have only tested the new method on one Mac, an M5 Pro, so check it against your own results.</p>
+            ]]></description>
+            <enclosure url="https://github.com/mattbirchler/Statarino-releases/releases/download/v0.9.7-9/Statarino-0.9.7-9.zip" type="application/octet-stream" sparkle:edSignature="I+39OnMB9eOknWsZZi7LXgQqLx8xPOMh9bPtrBZMXh3pA0MN4JhkE8caYBINysraHHPKcag8V791IPAEySxABw==" length="4420747"/>
+        </item>
+        <item>
             <title>Statarino 0.9.6</title>
             <pubDate>Sun, 29 Nov 2026 01:30:12 GMT</pubDate>
             <sparkle:version>8</sparkle:version>
